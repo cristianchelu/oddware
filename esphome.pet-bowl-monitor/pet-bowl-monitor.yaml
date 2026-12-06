@@ -473,7 +473,7 @@ number:
     mode: box
     initial_value: "500"
     unit_of_measurement: "g"
-    entity_category: diagnostic
+    entity_category: config
     disabled_by_default: False
 
   - platform: template
@@ -484,7 +484,7 @@ number:
     step: 1
     mode: box
     unit_of_measurement: "g"
-    entity_category: diagnostic
+    entity_category: config
     lambda: !lambda return id(bowl_weight);
     set_action:
       then:
@@ -573,7 +573,7 @@ button:
     name: "Set Zero (Tare)"
     id: set_zero_button
     icon: mdi:scale-balance
-    entity_category: diagnostic
+    entity_category: config
     on_press:
       then:
         - lambda: !lambda |-
@@ -586,7 +586,7 @@ button:
     name: "Calibrate with Known Weight"
     id: calibrate_button
     icon: mdi:scale-unbalanced
-    entity_category: diagnostic
+    entity_category: config
     on_press:
       then:
         - lambda: !lambda |-
