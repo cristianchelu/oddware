@@ -138,7 +138,7 @@ number:
     mode: box
     initial_value: ${bowl_weight}
     unit_of_measurement: "g"
-    entity_category: diagnostic
+    entity_category: config
     disabled_by_default: True
 
   - platform: template

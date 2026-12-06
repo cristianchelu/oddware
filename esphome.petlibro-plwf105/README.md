@@ -123,7 +123,7 @@ thresholds are substitutions.
 | Water / Filter Change Interval | number, days | |
 | Water Changed / Filter Changed | button | Resets the corresponding timer |
 | Calibration Last Performed | sensor, timestamp | Diagnostic |
-| Calibration Known Weight | number, g | Diagnostic, disabled by default |
+| Calibration Known Weight | number, g | Config, disabled by default |
 | Scale / Unfiltered Weight | sensor, g | Diagnostic; Unfiltered disabled by default |
 | WiFi Signal | sensor, dBm | Diagnostic; median of four samples, once a minute |
 | Operation Mode | text_sensor | Normal / Consumable Reset / Tare / Calibration |
